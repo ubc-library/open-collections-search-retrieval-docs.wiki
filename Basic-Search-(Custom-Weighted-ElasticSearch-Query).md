@@ -1,5 +1,7 @@
 The code with the query string is available at
-https://git.library.ubc.ca/open-collections/driad-back/blob/master/resources/query-production.json. Here is how to decipher the logic blocks:
+https://github.com/ubc-library/open-collections-search-retrieval-docs/blob/master/query-production.json.
+
+Here is how to decipher the logic blocks:
 ```
 x = number of search terms
 
