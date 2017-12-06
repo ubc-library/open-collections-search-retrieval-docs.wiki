@@ -80,5 +80,5 @@ geographicLocation: (*)
 #Will return records that contain any information in the geographicLocation field.
 ```
 
-You can learn more advanced search techniques from the Apache Lucene Query Syntax manual.
+You can learn more advanced search techniques from the [Apache Lucene Query Syntax manual](http://lucene.apache.org/core/2_9_4/queryparsersyntax.html).
 
