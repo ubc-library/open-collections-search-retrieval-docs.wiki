@@ -1,3 +1,38 @@
+The code with the query string is available at
+https://git.library.ubc.ca/open-collections/driad-back/blob/master/resources/query-production.json. Here is how to decipher the logic blocks:
+```
+x = number of search terms
+
+if:
+   x = 1 or x = 2, match both
+else if:
+   x > 2 and x < 7 match minimum 30%
+else:
+   x >= 7, match at least x - 3
+```
+
+**Examples:**
+```
+{
+match: {
+    "title": { /* the logic below applies to: Title */
+        "query": searchParams.query, 
+        "operator": "and", /* boost by 10 if search is all terms of title */
+        "boost": 10
+        }
+    }
+},
+{
+match: {
+    "title": { /* the logic below applies to: Title */
+        "query": searchParams.query, 
+        "minimum_should_match": "2<-30% 9<-3", /* if 2 terms match both, else ~30% for up to 8, else if num terms x >= 9 match at least x-3 */
+        "boost": 10
+        }
+    }
+}
+```
+
 A diagram depicting the query string algorithm is available at
 https://github.com/ubc-library/open-collections-search-retrieval-docs/blob/master/OC_Search_workflow.pdf. 
 
