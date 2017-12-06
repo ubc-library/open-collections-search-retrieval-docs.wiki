@@ -12,7 +12,7 @@ The queries listed above are interpreted as Advanced/Boolean search queries and 
 
 **Advanced/Boolean** search queries are processed as they are written using the Lucene Search Syntax rules (see https://open.library.ubc.ca/search/advanced for more info). Advanced search queries can be performed with the help of the query builder on the advanced search page, or in any other OC basic search box since using the correct syntax.
 
-It is expected that the two different approaches will yield differently weighted results lists. This allows users to use a different approach when one strategy is not effective.
+**It is expected that the two different approaches will yield differently weighted results lists. This allows users to use a different approach when one strategy is not effective.**
 
 Questions or recommendations should be added to LDPS-1058 for review by the OC advisory group.
 
