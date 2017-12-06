@@ -4,9 +4,9 @@ OC uses two different search algorithms:
 
 Basic search queries are any queries entered on the search box on Open Collections landing page (https://open.library.ubc.ca/) or search results page, except for:
 
-* Queries containing capital keywords such as AND,OR,NOR etc. (boolean operators in capital letters).
-* Queries using the “field:” construction. Example: campus:(UBCV)
-* Queries surrounded by double quotation marks. Example: "Web Service"
+* Queries containing capital keywords such as `AND,OR,NOR` etc. (boolean operators in capital letters).
+* Queries using the “field:” construction. Example: `campus:(UBCV)`
+* Queries surrounded by double quotation marks. Example: `"Web Service"`
 
 The queries listed above are interpreted as Advanced/Boolean search queries and follow the algorithm described below. 
 
