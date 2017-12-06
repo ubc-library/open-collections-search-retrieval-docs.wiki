@@ -1,1 +1,3 @@
-welcome
+## [OC search algorithms](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/OC-search-algorithms)
+## [OC Search tips](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/OC-Search-tips)
+## [Search indexing and display of fields in OC](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/Search-indexing-and-display-of-fields-in-OC)
