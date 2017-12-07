@@ -1,4 +1,4 @@
-* **Index for Search** determines if the property is searchable in OC (basic and advanced search).
+* **Index for Search** determines if the property is searchable in OC (advanced search).
 
 * **Display as Facet** determines if the property will be available as a facet in the search filter. Example:
 [<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/facets1.png" height="20">](https://github.com/ubc-library/metadata-application-profile/wiki/images/facets2.png)
