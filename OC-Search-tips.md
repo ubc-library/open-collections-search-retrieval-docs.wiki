@@ -1,3 +1,7 @@
+# Basic search queries
+
+Coming soon.
+
 # Advanced/Boolean search queries 
 
 You can use this syntax in any search bar in the Open Collections site (except by the search bar on the advanced search page) to quickly execute complex queries without relying on the advanced query builder tool.
