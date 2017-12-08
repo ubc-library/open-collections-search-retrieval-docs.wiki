@@ -1,5 +1,4 @@
-The code with the query string is available at
-https://github.com/ubc-library/open-collections-search-retrieval-docs/blob/master/query-production.json.
+The production query string is available at https://oc-index.library.ubc.ca/_queryString.
 
 Here is how to decipher the logic blocks:
 ```
