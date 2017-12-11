@@ -1,6 +1,42 @@
-# Basic search queries
+# Search strategies
 
-Coming soon.
+Following the search strategies below will increase your chances to retrieve the desired resource. You can use this tips in **any search bar in the Open Collections site** (except by the search bar on the advanced search page).
+
+**Creator:** If you are looking for authors, editors, composers, directors, organizations, etc, searches for `firstname lastname` or `lastname firstname` will display results that match all terms in any fields, by relevance. 
+`E.g.: Charles Darwin`
+
+For more precise results, `creator:“Lastname, firstname”` will return results that match this exact string of words within the field creator. `E.g.: creator:”Darwin, Charles”`
+
+Keep in mind middle name abbreviations and first name abbreviations in the case of academic papers.
+
+**Collection:** The best way to access a collection is to use the _“Browse by Collection”_ feature. This ensures you have access to the collection landing page and to the complete list of resources.
+
+**Date:** If you are looking for an item that was created on a specific date, you can add `AND dateCreated:YYYY-MM-DD` to the end of your query. 
+`E.g.: Charles Darwin AND dateCreated:1874-03-21`
+
+It is also possible to filter your results based on a date range, using the date filter in the left sidebar on the search results page.
+
+**DOI or any other identifiers:** DOIs and identifiers fields are only searchable by the advanced search algorithm, meaning the queries must have quotation marks:
+`E.g.: "10.14288/1.0000087" `
+`E.g.: "RBSC_ARC_1731_1_16"`
+
+**Title:** Phrases wrapped in double quotation marks or between parenthesis will be matched exactly. 
+`E.g.: "Sketches in British Columbia"`
+
+**UBC community and its partners materials:** If you are looking for research and teaching materials created by the UBC community and its partners, you can opt to search cIRcle records only (radius button under the search bar). 
+
+**Filters:** Filters will show up in the left sidebar on the search results page. Search results can be filtered by:
+
+* Collection
+* Creator
+* Date
+* Type
+* Genre
+* Campus
+* Subject
+* Affiliation
+* Degree
+* Program
 
 # Advanced/Boolean search queries 
 
