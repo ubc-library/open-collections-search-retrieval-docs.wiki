@@ -24,7 +24,7 @@ It is also possible to filter your results based on a date range, using the date
 `E.g.: title:( Research Library )`
 
 Phrases wrapped in double quotation marks or between parenthesis will be matched exactly. 
-`E.g.: "Sketches in British Columbia"`
+`E.g.: title:"Sketches in British Columbia"`
 
 **UBC community and its partners materials:** If you are looking for research and teaching materials created by the UBC community and its partners, you can opt to search cIRcle records only (radius button under the search bar). 
 
