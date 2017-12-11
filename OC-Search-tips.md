@@ -2,7 +2,7 @@
 
 Following the search strategies below will increase your chances to retrieve the desired resource. You can use this tips in **any search bar in the Open Collections site** (except by the search bar on the advanced search page).
 
-**Creator:** If you are looking for authors, editors, composers, directors, organizations, etc, searches for `firstname lastname` or `lastname firstname` will display results that match all terms in any fields, by relevance. 
+**Creator:** If you are looking for authors, editors, composers, directors, organizations, etc, searches for `creator:( firstname lastname )` or `creator:( lastname firstname )` will display results that match all terms in the creator field, by relevance. 
 `E.g.: Charles Darwin`
 
 For more precise results, `creator:“Lastname, firstname”` will return results that match this exact string of words within the field creator. `E.g.: creator:”Darwin, Charles”`
@@ -20,7 +20,10 @@ It is also possible to filter your results based on a date range, using the date
 `E.g.: "10.14288/1.0000087" `
 `E.g.: "RBSC_ARC_1731_1_16"`
 
-**Title:** Phrases wrapped in double quotation marks or between parenthesis will be matched exactly. 
+**Title:** If you are unsure about the exact title, you can use `title:( Keyword1 Keyword2 )`.
+`E.g.: title:( Research Library )`
+
+Phrases wrapped in double quotation marks or between parenthesis will be matched exactly. 
 `E.g.: "Sketches in British Columbia"`
 
 **UBC community and its partners materials:** If you are looking for research and teaching materials created by the UBC community and its partners, you can opt to search cIRcle records only (radius button under the search bar). 
