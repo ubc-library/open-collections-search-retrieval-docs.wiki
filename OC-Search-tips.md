@@ -3,7 +3,7 @@
 Following the search strategies below will increase your chances to retrieve the desired resource. You can use this tips in **any search bar in the Open Collections site** (except by the search bar on the advanced search page).
 
 **Creator:** If you are looking for authors, editors, composers, directors, organizations, etc, searches for `creator:( firstname lastname )` or `creator:( lastname firstname )` will display results that match all terms in the creator field, by relevance. 
-`E.g.: Charles Darwin`
+`E.g.: creator:( Charles Darwin )`
 
 For more precise results, `creator:“Lastname, firstname”` will return results that match this exact string of words within the field creator. `E.g.: creator:”Darwin, Charles”`
 
