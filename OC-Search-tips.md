@@ -81,7 +81,7 @@ Filters will show up in the left sidebar on the search results page. Search resu
 
 # Advanced/Boolean search queries 
 
-You can use this syntax in any search bar in the Open Collections site (except by the search bar on the advanced search page) to quickly execute complex queries without relying on the advanced query builder tool.
+You can use this syntax in any search bar in the Open Collections site to quickly execute complex queries without relying on the advanced query builder tool on the advanced search page.
 
 ## Boolean operators
 
