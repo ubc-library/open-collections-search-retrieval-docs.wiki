@@ -49,7 +49,7 @@ If you are looking for an item that was created on a specific date, you can add 
 It is also possible to filter your results based on a date range, using the date filter in the left sidebar on the search results page.
 
 ### **DOI or any other identifiers** 
-DOIs and identifiers fields are only searchable by the advanced search algorithm, meaning the queries must have quotation marks:
+DOIs and identifiers fields are only searchable by the advanced search algorithm, meaning that the queries must be surrounded by quotation marks:
 `E.g.: "10.14288/1.0000087" `
 `E.g.: "RBSC_ARC_1731_1_16"`
 
