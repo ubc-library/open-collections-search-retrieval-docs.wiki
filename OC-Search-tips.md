@@ -1,6 +1,6 @@
 # Search strategies
 
-Following the search strategies below will increase your chances to retrieve the desired resource. You can use this tips in **any search bar in the Open Collections site** (except by the search bar on the advanced search page).
+Following the search strategies below will increase your chances to retrieve the desired resource. You can use this tips in **any search bar in the Open Collections site** (except by the query builder on the advanced search page).
 
 **Creator:** If you are looking for authors, editors, composers, directors, organizations, etc, searches for `creator:( firstname lastname )` or `creator:( lastname firstname )` will display results that match all terms in the creator field, by relevance. 
 `E.g.: creator:( Charles Darwin )`
