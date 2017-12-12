@@ -33,33 +33,40 @@ Any other queries use the **basic search** algorithm and will restrict the searc
 * Title (title)
 * Type (type)
 
-**Creator:** If you are looking for authors, editors, composers, directors, organizations, etc, searches for `creator:( firstname lastname )` or `creator:( lastname firstname )` will display results that match all terms in the creator field, by relevance. 
+### **Creator** 
+If you are looking for authors, editors, composers, directors, organizations, etc, searches for `creator:( firstname lastname )` or `creator:( lastname firstname )` will display results that match all terms in the creator field, by relevance. 
 `E.g.: creator:( Charles Darwin )`
 
 For more precise results, `creator:“Lastname, firstname”` will return results that match this exact string of words within the field creator. `E.g.: creator:”Darwin, Charles”`
 
 Keep in mind middle name abbreviations and first name abbreviations in the case of academic papers.
 
-**Collection:** The best way to access a collection is to use the _“Browse by Collection”_ feature. This ensures you have access to the collection landing page and to the complete list of resources.
+### **Collection** 
+The best way to access a collection is to use the _“Browse by Collection”_ feature. This ensures you have access to the collection landing page and to the complete list of resources.
 
-**Date:** If you are looking for an item that was created on a specific date, you can add `AND dateCreated:YYYY-MM-DD` to the end of your query. 
+### **Date** 
+If you are looking for an item that was created on a specific date, you can add `AND dateCreated:YYYY-MM-DD` to the end of your query. 
 `E.g.: Charles Darwin AND dateCreated:1874-03-21`
 
 It is also possible to filter your results based on a date range, using the date filter in the left sidebar on the search results page.
 
-**DOI or any other identifiers:** DOIs and identifiers fields are only searchable by the advanced search algorithm, meaning the queries must have quotation marks:
+### **DOI or any other identifiers** 
+DOIs and identifiers fields are only searchable by the advanced search algorithm, meaning the queries must have quotation marks:
 `E.g.: "10.14288/1.0000087" `
 `E.g.: "RBSC_ARC_1731_1_16"`
 
-**Title:** If you are unsure about the exact title, you can use `title:( Keyword1 Keyword2 )`.
+### **Title**
+If you are unsure about the exact title, you can use `title:( Keyword1 Keyword2 )`.
 `E.g.: title:( Research Library )`
 
 Phrases wrapped in double quotation marks or between parenthesis will be matched exactly. 
 `E.g.: title:"Sketches in British Columbia"`
 
-**UBC community and its partners materials:** If you are looking for research and teaching materials created by the UBC community and its partners, you can opt to search cIRcle records only (radius button under the search bar). 
+### **UBC community and its partners materials**
+If you are looking for research and teaching materials created by the UBC community and its partners, you can opt to search cIRcle records only (radius button under the search bar). 
 
-**Filters:** Filters will show up in the left sidebar on the search results page. Search results can be filtered by:
+### **Filters**
+Filters will show up in the left sidebar on the search results page. Search results can be filtered by:
 
 * Collection
 * Creator
