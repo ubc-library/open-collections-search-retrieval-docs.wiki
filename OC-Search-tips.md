@@ -2,8 +2,6 @@
 
 Following the search strategies below will increase your chances to retrieve the desired resource. You can use this tips in **any search bar in the Open Collections site** (except by the query builder on the advanced search page).
 
-Following the search strategies below will increase your chances to retrieve the desired resource. You can use this tips in any search bar in the Open Collections site (except by the query builder on the advanced search page).
-
 The following queries use the **advanced search** algorithm and will search for all metadata fields:
 
 * Queries containing capital keywords such as `AND,OR,NOR` etc. (boolean operators in capital letters).
