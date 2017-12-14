@@ -42,7 +42,7 @@ Keep in mind middle name abbreviations and first name abbreviations in the case 
 ### **Collection** 
 The best way to access a collection is to use the _“Browse by Collection”_ feature. This ensures you have access to the collection landing page and to the complete list of resources.
 
-[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/search_bar.png" height="150">](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/search_bar.png)
+[<img src="https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/search_bar.png" height="150">](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/search_bar.png)
 
 ### **Date** 
 If you are looking for an item that was created on a specific date, you can add `AND dateCreated:YYYY-MM-DD` to the end of your query. 
@@ -65,12 +65,12 @@ Phrases wrapped in double quotation marks or between parenthesis will be matched
 ### **UBC community and its partners materials**
 If you are looking for research and teaching materials created by the UBC community and its partners, you can opt to search cIRcle records only (radius button under the search bar).
 
-[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/search_bar.png" height="150">](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/search_bar.png)
+[<img src="https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/search_bar.png" height="150">](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/search_bar.png)
 
 ### **Filters**
 Filters will show up in the left sidebar on the search results page.
 
-[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/facets1.png" height="150">](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/facets2.png)
+[<img src="https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/facets1.png" height="150">](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/facets2.png)
 
 Search results can be filtered by:
 
