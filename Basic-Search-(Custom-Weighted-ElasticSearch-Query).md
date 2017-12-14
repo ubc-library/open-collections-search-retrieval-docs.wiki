@@ -1,25 +1,4 @@
-The custom-weighted ElasticSearch query boosts search results according to the field the matched terms are found within. The list of searchable fields in the default search query is restricted to the list below, for performance reasons.
-
-* affiliation
-* campus
-* category
-* collection
-* contents
-* creator
-* date
-* degree
-* description
-* genre
-* geographicLocation
-* language
-* peerReviewStatus
-* personOrCorporation
-* program
-* scholarlyLevel
-* series
-* subject
-* title
-* type
+The custom-weighted ElasticSearch query boosts search results according to the field the matched terms are found within. The list of searchable fields in the default search query is restricted to [this list](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/Search-indexing-and-display-of-fields-in-OC#index-for-basic-search), for performance reasons.
 
 The production query string is available at https://oc-index.library.ubc.ca/_queryString. Here is how to decipher the logic blocks:
 
