@@ -8,28 +8,7 @@ The following queries use the **advanced search** algorithm and will search for 
 * Queries using the “field:” construction. Example: `campus:(UBCV)`
 * Queries surrounded by double quotation marks. Example: `"Web Service"`
 
-Any other queries use the **basic search** algorithm and will restrict the search to the following metadata fields:
-
-* Affiliation (affiliation)
-* Campus (campus)
-* Category (category)
-* Collection (collection)
-* Contents (contents)
-* Creator (creator)
-* Date (date)
-* Degree (degree)
-* Description (description)
-* Genre (genre)
-* Geographic Location (geographicLocation)
-* Language (language)
-* Peer Review Status (peerReviewStatus)
-* Person Or Corporation (personOrCorporation)
-* Program (program)
-* Scholarly Level (scholarlyLevel)
-* Series (series)
-* Subject (subject)
-* Title (title)
-* Type (type)
+Any other queries use the **basic search** algorithm and will restrict the search to the metadata fields on [this list](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/Search-indexing-and-display-of-fields-in-OC#index-for-basic-search).
 
 ### **Creator** 
 If you are looking for authors, editors, composers, directors, organizations, etc, searches for `creator:( firstname lastname )` or `creator:( lastname firstname )` will display results that match all terms in the creator field, by relevance. 
