@@ -113,8 +113,8 @@ Determines if the property is searchable in OC (advanced search).
 
 ## Display as Facet
 
-Determines if the property will be available as a facet in the search filter. Example:
-[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/facets1.png" height="100">](https://github.com/ubc-library/metadata-application-profile/wiki/images/facets2.png)
+Determines if the property will be available as a facet in the search filter. 
+[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/facets1.png" height="120">](https://github.com/ubc-library/metadata-application-profile/wiki/images/facets2.png)
 
 * Affiliation
 * Campus
@@ -132,7 +132,8 @@ Determines if the property will be available as a facet in the search filter. Ex
 
 ## Advanced Search Parameter
 
-Determines if the property will be available on the menu for building advanced search queries. Example:[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/advanced_search.png" height="20">](https://github.com/ubc-library/metadata-application-profile/wiki/images/advanced_search.png)
+Determines if the property will be available on the menu for building advanced search queries. 
+<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/advanced_search.png" height="120">](https://github.com/ubc-library/metadata-application-profile/wiki/images/advanced_search.png)
 
 * Affiliation
 * Alternate Title
@@ -173,8 +174,8 @@ Determines if the property will be available on the menu for building advanced s
 
 ## Brief Search Result Display
 
-Determines if the property will be displayed in brief search results. Example: 
-[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/brief_search.png" height="20">](https://github.com/ubc-library/metadata-application-profile/wiki/images/brief_search.png)
+Determines if the property will be displayed in brief search results.  
+[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/brief_search.png" height="120">](https://github.com/ubc-library/metadata-application-profile/wiki/images/brief_search.png)
 
 * Collection
 * Creator
@@ -184,7 +185,8 @@ Determines if the property will be displayed in brief search results. Example:
 
 ## Long Search Result "Show Details"
 
-Determines if the property will be displayed in long search results. Example:[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/long_search.png" height="20">](https://github.com/ubc-library/metadata-application-profile/wiki/images/long_search.png)
+Determines if the property will be displayed in long search results. 
+[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/long_search.png" height="120">](https://github.com/ubc-library/metadata-application-profile/wiki/images/long_search.png)
 
 * Affiliation
 * Campus
