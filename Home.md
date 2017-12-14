@@ -14,6 +14,4 @@ The queries listed above are interpreted as Advanced/Boolean search queries and 
 
 **It is expected that the two different approaches will yield differently weighted results lists. This allows users to use a different approach when one strategy is not effective.**
 
-Questions or recommendations should be added to LDPS-1058 for review by the OC advisory group.
-
 
