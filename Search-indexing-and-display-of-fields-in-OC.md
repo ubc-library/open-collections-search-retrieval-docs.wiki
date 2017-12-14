@@ -135,7 +135,7 @@ Determines if the property will be available as a facet in the search filter.
 
 Determines if the property will be available on the menu for building advanced search queries. 
 
-[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/advanced_search.png" height="150">](https://github.com/ubc-library/metadata-application-profile/wiki/images/advanced_search.png)
+[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/advanced_search.png" height="180">](https://github.com/ubc-library/metadata-application-profile/wiki/images/advanced_search.png)
 
 * Affiliation
 * Alternate Title
@@ -190,7 +190,7 @@ Determines if the property will be displayed in brief search results.
 
 Determines if the property will be displayed in long search results. 
 
-[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/long_search.png" height="150">](https://github.com/ubc-library/metadata-application-profile/wiki/images/long_search.png)
+[<img src="https://github.com/ubc-library/metadata-application-profile/wiki/images/long_search.png" height="180">](https://github.com/ubc-library/metadata-application-profile/wiki/images/long_search.png)
 
 * Affiliation
 * Campus
