@@ -20,7 +20,6 @@ The custom-weighted ElasticSearch query boosts search results according to the f
 * subject
 * title
 * type
-* ubc.transcript
 
 The production query string is available at https://oc-index.library.ubc.ca/_queryString. Here is how to decipher the logic blocks:
 
