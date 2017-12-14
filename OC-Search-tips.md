@@ -87,7 +87,7 @@ Search results can be filtered by:
 
 # Advanced/Boolean search queries 
 
-You can use this syntax in any search bar in the Open Collections site to quickly execute complex queries instead of using the advanced query builder tool on the advanced search page.
+You can use this syntax in any search bar in the Open Collections site to quickly execute complex queries instead of using the advanced [query builder](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/query_builder.png) tool on the advanced search page.
 
 ## Boolean operators
 
