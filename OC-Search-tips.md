@@ -65,7 +65,7 @@ Phrases wrapped in double quotation marks or between parenthesis will be matched
 ### **UBC community and its partners materials**
 If you are looking for research and teaching materials created by the UBC community and its partners, you can opt to search cIRcle records only (radius button under the search bar).
 
-[<img src="https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/circle.png" height="150">](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/circle.png)
+[<img src="https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/circle.png" height="210">](https://github.com/ubc-library/open-collections-search-retrieval-docs/wiki/images/circle.png)
 
 ### **Filters**
 Filters will show up in the left sidebar on the search results page.
